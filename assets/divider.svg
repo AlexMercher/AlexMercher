@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="30" viewBox="0 0 1200 30" role="img"><defs>
+<linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#00d2ff"/><stop offset=".55" stop-color="#8b5cf6"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+<radialGradient id="bgl" cx=".25" cy=".2" r="1"><stop offset="0" stop-color="#0c2a3d"/><stop offset=".6" stop-color="#0a0e14"/></radialGradient>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs><line x1="0" y1="15" x2="1200" y2="15" stroke="#fff" stroke-opacity=".08"/><rect y="13" width="240" height="4" rx="2" fill="url(#g)" filter="url(#glow)"><animate attributeName="x" values="-240;1200" dur="5s" repeatCount="indefinite"/></rect></svg>
